@@ -1,0 +1,2 @@
+issueのformatがmasterだと、ghpages.pablishをすることで消える問題
+＝＞develop　branchのissue formatを編集することで解決！
